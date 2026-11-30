@@ -13,7 +13,7 @@ layers:
     - {t: L, h: LGUI}
     - {t: ;, h: LCTL}
   - [Z, X, C, V, B, N, M, ',', ., /]
-  - [Mouse, LSFT, Lower, Raise, SPC]
+  - [LSFT, Mouse, Lower, Raise, SPC]
   Colemak:
   - [Q, W, F, P, G, J, L, U, Y, ;]
   - - {t: A, h: LCTL}
@@ -27,7 +27,7 @@ layers:
     - {t: I, h: LGUI}
     - {t: O, h: LCTL}
   - [Z, X, C, V, B, K, M, ',', ., /]
-  - [Mouse, LSFT, Lower, Raise, SPC]
+  - [LSFT, Mouse, Lower, Raise, SPC]
   Lower:
   - [Globe, HOME, PGUP, PGDN, END, '', '7', '8', '9', BSPC]
   - - '['
@@ -77,8 +77,8 @@ layers:
   - ['', '', '', '', '', '', '', '', '', '']
   - [LCTL, LGUI, LALT, LSFT, DPI+, Back, Left click, Right click, Middle click, Forward]
   - [Sniping, '', Drag lock, Drag scroll, Snipe DPI+, '', '', '', '', '']
-  - - {type: held}
-    - ''
+  - - ''
+    - {type: held}
     - {t: ▽, type: trans}
     - Raise
     - ''
