@@ -76,7 +76,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
   // ├─────────────────────────────────────────────┤ ├─────────────────────────────────────────────┤
           KC_Z,    KC_X,    KC_C,    KC_V,    KC_B,       KC_N,    KC_M, KC_COMM,  KC_DOT, KC_SLSH,
   // ╰─────────────────────────────────────────────┤ ├─────────────────────────────────────────────╯
-                         KC_LSFT,   MOUSE,   LOWER,      RAISE,  KC_SPC
+                         MOUSE,   KC_LSFT,   LOWER,      RAISE,  KC_SPC
   //                   ╰───────────────────────────╯ ╰──────────────────╯
   ),
 
@@ -88,7 +88,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
   // ├─────────────────────────────────────────────┤ ├─────────────────────────────────────────────┤
           KC_Z,    KC_X,    KC_C,    KC_V,    KC_B,       KC_K,    KC_M, KC_COMM,  KC_DOT, KC_SLSH,
   // ╰─────────────────────────────────────────────┤ ├─────────────────────────────────────────────╯
-                         KC_LSFT,   MOUSE,   LOWER,      RAISE,  KC_SPC
+                         MOUSE,   KC_LSFT,   LOWER,      RAISE,  KC_SPC
   //                   ╰───────────────────────────╯ ╰──────────────────╯
   ),
 
@@ -146,7 +146,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
   // ├─────────────────────────────────────────────┤ ├─────────────────────────────────────────────┤
        SNIPING, XXXXXXX, DRG_TOG, DRGSCRL, S_D_MOD,    XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,
   // ╰─────────────────────────────────────────────┤ ├─────────────────────────────────────────────╯
-                         XXXXXXX, _______, _______,      RAISE, XXXXXXX
+                         _______, XXXXXXX, _______,      RAISE, XXXXXXX
   //                   ╰───────────────────────────╯ ╰──────────────────╯
   ),
 
@@ -200,9 +200,9 @@ enum combos {
 
 // HP(KC_A),HR(KC_S),HM(KC_D),HI(KC_F)
 // HI(KC_J),HM(KC_K),HR(KC_L),HP(KC_SCLN),
-const uint16_t PROGMEM tab_combo[] = {KC_LSFT, MOUSE, COMBO_END};
+const uint16_t PROGMEM tab_combo[] = {MOUSE, KC_LSFT, COMBO_END};
 // const uint16_t PROGMEM esc_combo[]   = {SFT_TAB, LOWER, COMBO_END};
-const uint16_t PROGMEM esc_combo[]   = {MOUSE, LOWER, COMBO_END};
+const uint16_t PROGMEM esc_combo[]   = {KC_LSFT, LOWER, COMBO_END};
 const uint16_t PROGMEM enter_combo[] = {RAISE, KC_SPC, COMBO_END};
 
 // const uint16_t PROGMEM lessthan_combo[]    = {KC_S, KC_X, COMBO_END};
